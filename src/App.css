@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+h1 {
+    font-family: 'Press Start 2P', cursive;
+}
+p {
+    font-family: 'roboto', cursive;
+    font-weight: bold;
+    font-style: italic;
+    color: #000000;
+    padding: 1rem;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 1rem;
+    margin: 1rem;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+}
+
+h2 .servicios {
+    font-family: 'Press Start 2P', cursive;
+}
+.lalala {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    color: #000000;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.h2contacto {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.5rem;
+    color: #000000;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    flex:auto;
+    padding-bottom: 1rem;
+}
+
+a {
+    font-family: 'Press Start 2P', sans-serif;
+}
+button {
+    font-family: 'Press Start 2P', sans-serif;
+    font-weight: bold;
+    font-style: italic;
+}
+/* ===== Productos  ===== */
+
+#lista-productos {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+margin-top: 2rem;
+}
+#lista-productos li {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-color: #f9f9f9;
+padding: 1rem;
+border-radius: 5px;
+box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+}
+
+#productoDetalle li {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-color: #f9f9f9;
+padding: 1rem;
+border-radius: 5px;
+box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+}

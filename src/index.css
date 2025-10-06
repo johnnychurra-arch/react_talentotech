@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap');
+@import "tailwindcss";
+
+:root {
+--font-press: "Press Start 2P", cursive;
+--font-roboto: "Roboto", sans-serif;
+}
